@@ -10,19 +10,19 @@ I’m studying Computer Science and Engineering (AI & ML) at D. Y. Patil Agricul
 
 ### [VitalGuard AI](https://github.com/Ritik-hub2024/VitalGuard_Ai) · Explainable risk alerts
 
-I led a five-person team building an Android app and a React dashboard that turn six vital signs into risk alerts. The prototype shows which signals contributed to each alert. The Android evaluation uses 120 synthetic cases. Clinical validation remains outside the scope of this project.
+I led a five-person team building an Android app and a React dashboard that turn six vital signs into risk alerts. The prototype shows which signals contributed to each alert. The Android evaluator generates 120 synthetic cases and scores a holdout of 40. This is an academic prototype without clinical validation.
 
 [Feature engineering](https://github.com/Ritik-hub2024/VitalGuard_Ai/blob/main/app/src/main/java/com/example/ml/FeatureEngineer.kt) · [Scoring and evaluation](https://github.com/Ritik-hub2024/VitalGuard_Ai/blob/main/app/src/main/java/com/example/ml/VitalGuardMlEngine.kt)
 
 ### [N.O.V.A.](https://github.com/Ritik-hub2024/NOVA---Ashhh-s-personal-AI-assistant) · Document retrieval and local AI
 
-I connected a desktop assistant to Gemini and a local Ollama model, built the interface, and worked on document retrieval. One design question was how to handle a cloud failure after the user has already seen part of an answer.
+I connected a desktop assistant to Gemini and a local Ollama model, built the interface, and worked on document retrieval. The router can switch to Ollama before the first words arrive. Once streaming starts, it stops on error to avoid repeating a partial answer.
 
 [Provider routing](https://github.com/Ritik-hub2024/NOVA---Ashhh-s-personal-AI-assistant/blob/main/nova_core/brain/providers/router.py) · [Document retrieval](https://github.com/Ritik-hub2024/NOVA---Ashhh-s-personal-AI-assistant/blob/main/nova_core/rag/retriever.py)
 
 ### [LeakGuard](https://github.com/Ritik-hub2024/VH26-AlgoMinds) · Python developer tools
 
-I led the AlgoMinds team building a static analyzer for unclosed resources. Across 46 curated cases, it classified 36 correctly and returned `UNKNOWN` on the remaining 10. The distinction matters when deciding whether a finding should block a code change.
+I led the AlgoMinds team building a static analyzer for unclosed resources. On a 46-case benchmark it caught all 16 leaks, cleared 16 safe examples, flagged 4 syntax errors, and marked 10 ownership cases as `UNKNOWN`. Reviewers can decide whether those uncertain cases should block a code change.
 
 [Benchmark report](https://github.com/Ritik-hub2024/VH26-AlgoMinds/blob/main/benchmark/BENCHMARK_REPORT.md) · [GitHub Actions workflow](https://github.com/Ritik-hub2024/VH26-AlgoMinds/blob/main/.github/workflows/ci.yml)
 
